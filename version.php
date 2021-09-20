@@ -30,6 +30,13 @@ $plugin->version = 2025012000;
 $plugin->requires = 2023042400;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->dependencies = [
+
+    // XTEC ************ ELIMINAT - Removed dependencies in tool_migratehvp2h5p
+    // 2021.09.20 @aginard
+    /*
     'mod_h5pactivity' => 2023042402,
     'mod_hvp' => 2020020500,
+    */
+    // ************ FI
+
 ];
